@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0290-word-pattern) |
+| [0389-find-the-difference](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0500-keyboard-row](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0500-keyboard-row) |
 | [1357-apply-discount-every-n-orders](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0905-sort-array-by-parity](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0191-number-of-1-bits) |
+| [0389-find-the-difference](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Two Pointers
 |  |
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0500-keyboard-row](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0500-keyboard-row) |
 | [0709-to-lower-case](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0709-to-lower-case) |
