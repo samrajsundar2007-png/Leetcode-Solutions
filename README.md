@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
+| [0292-nim-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0292-nim-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -326,4 +327,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
