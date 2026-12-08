@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0500-keyboard-row](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0500-keyboard-row) |
 | [0704-binary-search](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0389-find-the-difference) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Number Theory
 |  |
