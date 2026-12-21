@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1108-defanging-an-ip-address) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0409-longest-palindrome](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0561-array-partition](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0561-array-partition) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## String Matching
 |  |
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
