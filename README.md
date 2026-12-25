@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 ## Math
 |  |
