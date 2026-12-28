@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
+| [0415-add-strings](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0415-add-strings) |
 | [0500-keyboard-row](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0500-keyboard-row) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0709-to-lower-case](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0709-to-lower-case) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0067-add-binary) |
+| [0415-add-strings](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0292-nim-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0292-nim-game) |
+| [0415-add-strings](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0415-add-strings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
