@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1572-matrix-diagonal-sum](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2643-row-with-maximum-ones](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2643-row-with-maximum-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0500-keyboard-row) |
 | [1002-find-common-characters](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1002-find-common-characters) |
 | [1357-apply-discount-every-n-orders](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -343,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1221-split-a-string-in-balanced-strings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
