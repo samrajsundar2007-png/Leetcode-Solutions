@@ -409,4 +409,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/0561-array-partition) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/samrajsundar2007-png/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
